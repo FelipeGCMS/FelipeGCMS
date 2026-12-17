@@ -10,6 +10,10 @@ Onde uma campanha perde oportunidades? Para investigar, separo as lojas que rece
 
 [**Fechamento promocional**](https://github.com/FelipeGCMS/fechamento-promocional-demo) · Demonstração com dados fictícios. Mostra como identificar lojas com aceite sem positivação e comparar vendas por loja-dia quando os períodos têm durações diferentes.
 
+## Automações e engenharia de dados
+
+[**Cases de dados no varejo**](https://github.com/FelipeGCMS/automacoes-de-dados-varejo) · Consolidação em Parquet, atualização incremental, planejamento de orçamento e auditoria de promoções. Cada case traz uma decisão técnica e um exemplo com dados fictícios.
+
 ## Projetos pessoais
 
 | Projeto | Decisão de produto | Tecnologias |
@@ -22,5 +26,6 @@ Onde uma campanha perde oportunidades? Para investigar, separo as lojas que rece
 - Automatizo a conversão de arquivos de vendas para Parquet e uso Polars para filtrar os dados antes de consolidar os indicadores.
 - Comparo períodos promocionais levando em conta quantos dias cada loja participou.
 - Investigo divergências entre lojas da mesma rede e conflitos de vigência por produto.
+
 
 
