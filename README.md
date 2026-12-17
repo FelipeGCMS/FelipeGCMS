@@ -6,6 +6,10 @@ Trabalho com promoções no varejo. Uso Python, SQL, Power BI e DAX para acompan
 
 Onde uma campanha perde oportunidades? Para investigar, separo as lojas que receberam a oferta, as que aceitaram e as que registraram vendas. Essa divisão ajuda a decidir onde atuar na próxima campanha.
 
+## Case em destaque
+
+[**Fechamento promocional**](https://github.com/FelipeGCMS/fechamento-promocional-demo) · Demonstração com dados fictícios. Mostra como identificar lojas com aceite sem positivação e comparar vendas por loja-dia quando os períodos têm durações diferentes.
+
 ## Projetos pessoais
 
 | Projeto | Decisão de produto | Tecnologias |
@@ -18,3 +22,4 @@ Onde uma campanha perde oportunidades? Para investigar, separo as lojas que rece
 - Automatizo a conversão de arquivos de vendas para Parquet e uso Polars para filtrar os dados antes de consolidar os indicadores.
 - Comparo períodos promocionais levando em conta quantos dias cada loja participou.
 - Investigo divergências entre lojas da mesma rede e conflitos de vigência por produto.
+
