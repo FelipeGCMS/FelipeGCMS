@@ -1,0 +1,20 @@
+# Felipe Gustavo Costa Miranda de Souza
+
+**Dados, inteligência de negócios e desenvolvimento de software**
+
+Trabalho com promoções no varejo. Uso Python, SQL, Power BI e DAX para acompanhar o que acontece entre a oferta de uma promoção e a venda na loja.
+
+Onde uma campanha perde oportunidades? Para investigar, separo as lojas que receberam a oferta, as que aceitaram e as que registraram vendas. Essa divisão ajuda a decidir onde atuar na próxima campanha.
+
+## Projetos pessoais
+
+| Projeto | Decisão de produto | Tecnologias |
+|---|---|---|
+| Projeto 85 | Permitir a consulta de alimentos sem internet e reunir refeições e treinos em um diário | Android, Java, JavaScript, Python |
+| Minha Mesada | Aproximar a educação financeira da rotina familiar com tarefas, metas e acompanhamento pelos responsáveis | C#, .NET MAUI, SQLite, Supabase |
+
+## Experiência com dados
+
+- Automatizo a conversão de arquivos de vendas para Parquet e uso Polars para filtrar os dados antes de consolidar os indicadores.
+- Comparo períodos promocionais levando em conta quantos dias cada loja participou.
+- Investigo divergências entre lojas da mesma rede e conflitos de vigência por produto.
