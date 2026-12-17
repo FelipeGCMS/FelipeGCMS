@@ -8,7 +8,12 @@ Onde uma campanha perde oportunidades? Para investigar, separo as lojas que rece
 
 ## Case em destaque
 
-[**Fechamento promocional**](https://github.com/FelipeGCMS/fechamento-promocional-demo) · Demonstração com dados fictícios. Mostra como identificar lojas com aceite sem positivação e comparar vendas por loja-dia quando os períodos têm durações diferentes.
+**Fechamento promocional.** Demonstração com dados fictícios. Mostra como identificar lojas com aceite sem positivação e comparar vendas por loja-dia quando os períodos têm durações diferentes.
+
+[**Abrir demo interativa**](https://felipegcms.github.io/fechamento-promocional-demo/) · [Ver código e testes](https://github.com/FelipeGCMS/fechamento-promocional-demo)
+
+<img width="1120" height="785" alt="Captura real da demo: funil de adesão e vendas por loja-dia" src="https://github.com/user-attachments/assets/8241bbd8-ec5c-47af-b57e-9d6588c08958" />
+
 
 ## Automações e engenharia de dados
 
@@ -26,6 +31,8 @@ Onde uma campanha perde oportunidades? Para investigar, separo as lojas que rece
 - Automatizo a conversão de arquivos de vendas para Parquet e uso Polars para filtrar os dados antes de consolidar os indicadores.
 - Comparo períodos promocionais levando em conta quantos dias cada loja participou.
 - Investigo divergências entre lojas da mesma rede e conflitos de vigência por produto.
+
+
 
 
 
