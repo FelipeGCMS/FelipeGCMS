@@ -14,12 +14,13 @@ Onde uma campanha perde oportunidades? Para investigar, separo as lojas que rece
 
 | Projeto | Decisão de produto | Tecnologias |
 |---|---|---|
-| Projeto 85 | Permitir a consulta de alimentos sem internet e reunir refeições e treinos em um diário | Android, Java, JavaScript, Python |
-| Minha Mesada | Aproximar a educação financeira da rotina familiar com tarefas, metas e acompanhamento pelos responsáveis | C#, .NET MAUI, SQLite, Supabase |
+| [Projeto 85](https://github.com/FelipeGCMS/projeto-85-case) | Permitir a consulta de alimentos sem internet e reunir refeições e treinos em um diário | Android, Java, JavaScript, Python |
+| [Minha Mesada](https://github.com/FelipeGCMS/minha-mesada-case) | Aproximar a educação financeira da rotina familiar com tarefas, metas e acompanhamento pelos responsáveis | C#, .NET MAUI, SQLite, Supabase |
 
 ## Experiência com dados
 
 - Automatizo a conversão de arquivos de vendas para Parquet e uso Polars para filtrar os dados antes de consolidar os indicadores.
 - Comparo períodos promocionais levando em conta quantos dias cada loja participou.
 - Investigo divergências entre lojas da mesma rede e conflitos de vigência por produto.
+
 
